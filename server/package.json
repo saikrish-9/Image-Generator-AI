@@ -4,8 +4,8 @@
   "description": "",
   "license": "ISC",
   "author": "saikrishna",
-  "type": "commonjs",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "nodemon index.js"
   },
@@ -16,6 +16,6 @@
     "express": "^5.2.1",
     "mongoose": "^9.2.1",
     "nodemon": "^3.1.13",
-    "openai": "^6.22.0"
+    "openai": "^3.1.0"
   }
 }
